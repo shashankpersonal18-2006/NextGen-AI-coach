@@ -1,0 +1,6 @@
+{
+  "name": "NextGen AI Coach",
+  "description": "NextGen AI Coach - Premier fitness center & personal coaching platform with live class schedules, expert trainers, membership passes, AI workout & meal generators, and motion tracking.",
+  "requestFramePermissions": ["camera", "microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
